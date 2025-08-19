@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Box das Rações</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-central-area" id="logo-header">
+      <div class="logo-search-row">
+        <img src="imagens/logo-box-das-racoes.png" alt="Logotipo da loja Box das Rações" class="logo">
+        <div class="logo-search-content">
+          <div class="logo-title">
+            <p class="slogan">
+              <strong>O seu pet</strong>
+              <span class="slogan-destaque">merece o melhor!</span>
+            </p>
+          </div>
+          <div class="search-bar-header">
+            <div class="search-container">
+              <input type="text" placeholder="O que seu pet precisa?" aria-label="Buscar produtos">
+              <span class="search-icon">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="10" cy="10" r="7" stroke="#111" stroke-width="2"/>
+                  <line x1="16.0607" y1="16.4749" x2="20" y2="20.4142" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="logo-links">
+        <div class="dropdown">
+          <a href="#">CÃES <span class="dropdown-arrow">▼</span></a>
+          <div class="dropdown-content">
+            <a href="#">Ração para Cães</a>
+            <a href="#">Petiscos</a>
+            <a href="#">Acessórios</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#">GATOS <span class="dropdown-arrow">▼</span></a>
+          <div class="dropdown-content">
+            <a href="#">Ração para Gatos</a>
+            <a href="#">Areia</a>
+            <a href="#">Arranhadores</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#">OUTROS PETS <span class="dropdown-arrow">▼</span></a>
+          <div class="dropdown-content">
+            <a href="#">Pássaros</a>
+            <a href="#">Roedores</a>
+            <a href="#">Peixes</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#">MEDICAMENTOS <span class="dropdown-arrow">▼</span></a>
+          <div class="dropdown-content">
+            <a href="#">Antipulgas</a>
+            <a href="#">Vermífugos</a>
+            <a href="#">Vitaminas</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#">HIGIENE & LIMPEZA <span class="dropdown-arrow">▼</span></a>
+          <div class="dropdown-content">
+            <a href="#">Shampoo</a>
+            <a href="#">Tapetes Higiênicos</a>
+            <a href="#">Desinfetantes</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#">ACESSÓRIOS <span class="dropdown-arrow">▼</span></a>
+          <div class="dropdown-content">
+            <a href="#">Coleiras</a>
+            <a href="#">Camas</a>
+            <a href="#">Brinquedos</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#">JARDINAGEM <span class="dropdown-arrow">▼</span></a>
+          <div class="dropdown-content">
+            <a href="#">Adubos</a>
+            <a href="#">Ferramentas</a>
+            <a href="#">Vasos</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#">PROMOÇÕES % <span class="dropdown-arrow">▼</span></a>
+          <div class="dropdown-content">
+            <a href="#">Descontos</a>
+            <a href="#">Kits</a>
+            <a href="#">Ofertas Relâmpago</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="custom-carousel" aria-label="Carrossel de imagens">
+    <div class="carousel-track">
+      <div class="carousel-slide active">
+        <img src="https://segredosdomundo.r7.com/wp-content/uploads/2019/07/descubra-agora-5-cuidados-que-se-deve-ter-com-os-filhotes-de-cachorro-3.jpg?auto=format&fit=crop&w=1600&q=80" alt="Filhotes de cachorro">
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=1600&q=80" alt="Cachorro feliz">
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=1600&q=80" alt="Gato deitado">
+      </div>
+    </div>
+    <button class="carousel-arrow left" id="carousel-prev" aria-label="Anterior">&#60;</button>
+    <button class="carousel-arrow right" id="carousel-next" aria-label="Próximo">&#62;</button>
+  </div>
+
+  <main>
+    <section class="section" id="produtos">
+      <h2>Produtos em destaque</h2>
+      <p>Rações, medicamentos, petiscos e acessórios para cães e gatos. Tudo com o melhor preço e qualidade.</p>
+    </section>
+
+    <section class="section" id="sobre">
+      <h2>Sobre nós</h2>
+      <p>Somos apaixonados por animais e oferecemos os melhores produtos para garantir a saúde e felicidade dos seus pets. Atendimento humanizado e entrega rápida!</p>
+    </section>
+
+    <section class="section" id="contato">
+      <h2>Contato</h2>
+      <p>
+        📞 (+55) 79 99902-8870 <br>
+        📍 Rua Silvio Romero № 328 - Santo Antônio<br>
+        📱 <a href="https://wa.me/5579999028870" target="_blank" rel="noopener noreferrer">Fale conosco no WhatsApp</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &copy; 2025 Box das Rações - Todos os direitos reservados.
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a href="https://wa.me/5579999028870" target="_blank" id="whatsapp-float" rel="noopener noreferrer" aria-label="WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp">
+  </a>
+    <!-- Botões flutuantes Favoritos e Carrinho -->
+    <button id="fav-btn" class="floating-button" title="Favoritos" aria-label="Favoritos">
+      <!-- Ícone de coração mais arredondado, sem ponto/traço embaixo -->
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M12 20c-.2 0-.4-.1-.6-.2C7.2 16.1 4.5 13.3 4.5 10.5c0-2 1.6-3.5 3.5-3.5 1.1 0 2.2.6 2.8 1.6.6-1 1.7-1.6 2.8-1.6 1.9 0 3.5 1.5 3.5 3.5 0 2.8-2.7 5.6-6.9 9.3-.2.1-.4.2-.6.2z" stroke="#23235b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <button id="cart-btn" class="floating-button" title="Carrinho" aria-label="Carrinho">
+      <!-- Ícone de carrinho mais estilizado -->
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M6.5 7h11l-1.5 7h-9z" stroke="#23235b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="7.5" y="7" width="9" height="2" rx="1" stroke="#23235b" stroke-width="1.5" fill="#fff"/>
+        <circle cx="9" cy="18.5" r="0.7" stroke="#23235b" stroke-width="2" fill="#fff"/>
+        <circle cx="15" cy="18.5" r="0.7" stroke="#23235b" stroke-width="2" fill="#fff"/>
+        <path d="M9 7V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5V7" stroke="#23235b" stroke-width="1.5"/>
+        <path d="M8.5 14h7" stroke="#23235b" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <!-- Sidebar Favoritos -->
+    <div id="fav-sidebar" class="sidebar" aria-label="Favoritos">
+      <button class="close-btn" aria-label="Fechar">&times;</button>
+      <h2>Favoritos</h2>
+      <p>Seus itens favoritos aparecerão aqui.</p>
+    </div>
+    <!-- Sidebar Carrinho -->
+    <div id="cart-sidebar" class="sidebar" aria-label="Carrinho">
+      <button class="close-btn" aria-label="Fechar">&times;</button>
+      <h2>Seu Carrinho</h2>
+      <p>Seus itens adicionados aparecerão aqui.</p>
+    </div>
+    <!-- Overlay -->
+    <div class="overlay"></div>
+    <!-- Ações do Usuário -->
+    <div class="user-actions user-actions-top">
+      <div class="header-icons-right">
+        <a href="https://wa.me/5579999028870" target="_blank" class="whatsapp-header-button" rel="noopener noreferrer">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp" style="width:22px; height:22px; vertical-align:middle; margin-right:8px;">
+          Compre agora no WhatsApp
+        </a>
+        <a href="https://www.instagram.com/boxdasracoesefarmaciapet/" target="_blank" class="instagram-header-icon" title="Instagram" rel="noopener noreferrer">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" style="width:28px; height:28px; vertical-align:middle;">
+        </a>
+      </div>
+      <div class="user-actions-row">
+        <a href="#" class="user-action-btn" id="btn-cadastro" onclick="openCadastroModal(event)">Cadastro</a>
+        <a href="#" class="user-action-btn" id="btn-entrar" onclick="openEntrarModal(event)">Entrar</a>
+      </div>
+    </div>
+    <!-- Modal Cadastro -->
+    <div id="modal-cadastro" class="modal-user" tabindex="-1" aria-hidden="true">
+      <div class="modal-user-content">
+        <button class="modal-close" onclick="closeUserModal('modal-cadastro')">&times;</button>
+        <h2>Cadastro</h2>
+        <form>
+          <input type="text" placeholder="Nome completo" required>
+          <input type="email" placeholder="E-mail" required>
+          <input type="password" placeholder="Senha" required>
+          <button type="submit" class="user-action-btn">Cadastrar</button>
+        </form>
+      </div>
+    </div>
+    <!-- Modal Entrar -->
+    <div id="modal-entrar" class="modal-user" tabindex="-1" aria-hidden="true">
+      <div class="modal-user-content">
+        <button class="modal-close" onclick="closeUserModal('modal-entrar')">&times;</button>
+        <h2>Entrar</h2>
+        <form>
+          <input type="email" placeholder="E-mail" required>
+          <input type="password" placeholder="Senha" required>
+          <button type="submit" class="user-action-btn">Entrar</button>
+        </form>
+      </div>
+    </div>
+
+  <script src="script.js"></script>
+  <script>
+function openCadastroModal(e) {
+  e.preventDefault();
+  document.getElementById('modal-cadastro').style.display = 'flex';
+  document.getElementById('modal-cadastro').focus();
+}
+function openEntrarModal(e) {
+  e.preventDefault();
+  document.getElementById('modal-entrar').style.display = 'flex';
+  document.getElementById('modal-entrar').focus();
+}
+function closeUserModal(id) {
+  document.getElementById(id).style.display = 'none';
+}
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    document.getElementById('modal-cadastro').style.display = 'none';
+    document.getElementById('modal-entrar').style.display = 'none';
+  }
+});
+</script>
+</body>
+</html>
